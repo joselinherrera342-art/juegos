@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ahorcado",
+    "archivo": "AhorcadoGame.js",
+    "descripcion": "Adivina la palabra antes de que el muñeco quede colgado.",
+    "imagen": "https://tu-servidor.com/img/ahorcado.png",
+    "puntaje": true
+  },
+  {
+    "id": 2,
+    "nombre": "Trivia",
+    "archivo": "TriviaGame.js",
+    "descripcion": "Responde preguntas y demuestra cuánto sabes.",
+    "imagen": "https://tu-servidor.com/img/trivia.png",
+    "puntaje": true
+  },
+  {
+    "id": 3,
+    "nombre": "Piedra, Papel o Tijera",
+    "archivo": "PiedraPapelTijera.js",
+    "descripcion": "¡Juega contra la máquina y gana!",
+    "imagen": "https://tu-servidor.com/img/piedra-papel-tijera.png",
+    "puntaje": false
+  },
+  {
+    "id": 4,
+    "nombre": "Tic Tac Toe",
+    "archivo": "TicTacToeGame.js",
+    "descripcion": "El clásico 3 en raya.",
+    "imagen": "https://tu-servidor.com/img/tictactoe.png",
+    "puntaje": false
+  },
+  {
+    "id": 5,
+    "nombre": "Conecta 4",
+    "archivo": "Conecta4Game.js",
+    "descripcion": "Conecta cuatro fichas seguidas para ganar.",
+    "imagen": "https://tu-servidor.com/img/conecta4.png",
+    "puntaje": true
+  },
+  {
+    "id": 6,
+    "nombre": "Endless Runner",
+    "archivo": "EndlessRunnerGame.js",
+    "descripcion": "Corre y esquiva obstáculos infinitos.",
+    "imagen": "https://tu-servidor.com/img/runner.png",
+    "puntaje": true
+  },
+  {
+    "id": 7,
+    "nombre": "Simon",
+    "archivo": "SimonGame.js",
+    "descripcion": "Repite la secuencia de luces y sonidos.",
+    "imagen": "https://tu-servidor.com/img/simon.png",
+    "puntaje": true
+  },
+  {
+    "id": 8,
+    "nombre": "Fútbol",
+    "archivo": "FutbolGame.js",
+    "descripcion": "¡Anota goles y gana el partido!",
+    "imagen": "https://tu-servidor.com/img/futbol.png",
+    "puntaje": true
+  },
+  {
+    "id": 9,
+    "nombre": "Carrera",
+    "archivo": "CarreraGame.js",
+    "descripcion": "Corre contra el tiempo y gana la carrera.",
+    "imagen": "https://tu-servidor.com/img/carrera.png",
+    "puntaje": true
+  }
+]
